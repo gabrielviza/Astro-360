@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astro-360"
+  short_description: "Webs Astro con narrativa, animación y evolución"
+  default_prompt: "Usa $astro-360 para crear una web en Astro con una narrativa clara y movimiento adecuado al proyecto."
