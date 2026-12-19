@@ -1,5 +1,12 @@
 # Historial de Astro-360
 
+## 1.1.0 — 2026-12-19
+
+- Entrevista adaptativa, prompt de aula y entregas estáticas sin base de datos.
+- Rutas de información, ventas, inmersión y catálogo. Integración del material anterior de marca, SEO, seguridad y validación.
+- Módulo de WhatsApp con pruebas de variantes, cálculo, errores y codificación. Ejecutar con `node --test tests/*.mjs`.
+- Validación de la habilidad correcta y tres pruebas de Node superadas. No se probó una web completa ni se enviaron mensajes.
+
 ## 1.0.0 — 2026-10-29
 
 ### Incorporado

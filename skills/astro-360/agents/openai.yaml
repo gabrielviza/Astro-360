@@ -1,4 +1,4 @@
 interface:
   display_name: "Astro-360"
-  short_description: "Webs Astro con narrativa, animación y evolución"
-  default_prompt: "Usa $astro-360 para crear una web en Astro con una narrativa clara y movimiento adecuado al proyecto."
+  short_description: "Webs informativas, ventas y catálogos con WhatsApp"
+  default_prompt: "Usa $astro-360 como diseñador web y desarrollador full stack senior especializado en front-end. Entrevístame y crea una web limpia en Astro sin base de datos, con una acción principal clara."

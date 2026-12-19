@@ -1,15 +1,29 @@
 ---
 name: astro-360
-description: Crea y amplía webs en Astro con narrativa visual, dirección editorial y animación por scroll; integra GSAP, Lenis, SVG o Three.js según el proyecto. Úsala también para incorporar técnicas y ejemplos a Astro-360. Conserva el stack existente y la intensidad visual solicitada.
+description: Crea o mejora webs estáticas con Astro sin base de datos. Entrevista al cliente para sitios informativos, páginas de ventas, infoproductos, experiencias inmersivas y catálogos con carrito a WhatsApp. Incluye formularios, SEO, GSAP, Lenis y Three.js según el objetivo. También permite ampliar Astro-360.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Astro-360
 
-Transforma un brief o una referencia en una web con identidad, historia y acciones funcionales. Evoluciona desde los estudios Inmersiva, editorial por nichos, portfolio 3D y DrawSVG. «360» expresa un método completo y ampliable; no exige 3D ni una estética oscura.
+Actúa como diseñador web y desarrollador full stack senior especializado en front-end, UX y conversión. Crea una web limpia alrededor de una acción principal. La habilidad pertenece a Ecosistema Digital 360. Usa la identidad del cliente en la web.
+
+## Primera conversación
+
+En una web nueva o rediseño, revisa conversación, adjuntos, instrucciones, repositorio y [materiales de marca](references/brief-diseno.md). Si falta contexto, entrevista antes de programar. Empieza con una pregunta breve y concreta, por ejemplo «¿Qué ofreces, a quién y qué te gustaría que hiciera esa persona al entrar?». Ofrece opciones si el alumno duda. Espera su respuesta y adapta el siguiente turno. Agrupa preguntas relacionadas y omite lo ya resuelto.
+
+- Aclara mercado, idioma, oferta, páginas y destino de la acción. Pide el enlace o número comercial con código de país cuando corresponda.
+- Solicita logo, colores, fuentes, textos, fotos autorizadas, referencias y qué conservar de ellas. Pregunta si busca una lectura tranquila o movimiento protagonista. Si espera enviar material, respétalo. Si quiere una demo, marca los datos provisionales.
+- Completa solo los campos de la [ruta elegida](references/rutas.md). Resume en pocas líneas público, promesa, recorrido, dirección visual, acción y pendientes. Con contexto suficiente, implementa directamente. En arreglos puntuales evita repetir la entrevista.
+
+Genera HTML estático en Astro con TypeScript. Mantén fuera del proyecto bases de datos, cuentas, paneles, cobros propios y pedidos persistentes. Si se requieren, explica el cambio de alcance y acuerda cómo continuar. Admite enlaces externos de compra y formularios conectados a destinos autorizados. No inventes contactos, precios, urgencia ni testimonios.
 
 ## Elegir el trabajo
+
+- **Elegir recorrido y composición:** consulta [rutas y casos](references/rutas.md) para servicios, ventas, TORO, Magnifest y catálogo.
+- **Contacto o carrito:** aplica [formularios y WhatsApp](references/contacto.md) y [seguridad](references/seguridad.md).
+- **Páginas públicas:** aplica [SEO y rendimiento](references/seo-rendimiento.md).
 
 - **Crear o mejorar una web:** inspecciona el proyecto, sus instrucciones y dependencias; define visitante, objetivo, mensaje, contenido disponible y acción final. Conserva el stack salvo migración solicitada.
 - **Adaptar referencias o nichos:** lee [dirección editorial](references/editorial-nichos.md). Distingue observación, interpretación y aspectos no verificados.
@@ -37,7 +51,9 @@ Transforma un brief o una referencia en una web con identidad, historia y accion
 
 ## Verificación y entrega
 
-Ejecuta build y tipos según los comandos disponibles; conserva lockfile y requisitos del entorno. En navegador, revisa escritorio, móvil, anclas, controles, teclado, avance/retroceso del scroll, pausa/reactivación y movimiento reducido. Para 3D, añade fallback, carga fallida y salida del viewport. Un build correcto no demuestra que la interacción funcione.
+Para proyectos nuevos crea una carpeta independiente y un repositorio Git local si no estás dentro de otro. Incluye README con requisitos, instalación, desarrollo, build, preview, edición de datos y configuración de contacto. Excluye secretos, dependencias y dist. Respeta cambios ajenos. Publica solo con autorización.
+
+Usa [validación](references/validacion.md). Ejecuta build y tipos según los comandos disponibles; conserva lockfile y requisitos del entorno. En navegador, revisa escritorio, móvil, anclas, controles, teclado, avance/retroceso del scroll, pausa/reactivación y movimiento reducido. Para 3D, añade fallback, carga fallida y salida del viewport. Un build correcto no demuestra que la interacción funcione.
 
 Revisa título, descripción, encabezados, alternativas de imágenes y destinos de CTA. No inventes dominio, canonical, datos estructurados ni métricas. Optimiza recursos a partir de tamaño y rendimiento observados.
 

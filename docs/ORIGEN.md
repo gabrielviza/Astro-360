@@ -30,3 +30,12 @@ La habilidad sintetiza instrucciones; no distribuye bundles, marcas, fotografía
 - [OpenAI: construcción de habilidades](https://developers.openai.com/plugins/build/skills).
 
 Otros enlaces oficiales en los módulos sirven de consulta para nuevas implementaciones. Revalida compatibilidad con las versiones instaladas. Esta habilidad no certifica automáticamente ningún proyecto nuevo.
+
+## Ampliación del 19 de diciembre de 2026
+
+- TORO, proyecto automotriz ficticio de Claude en `toro-web`, revisión local fd5027d. Se inspeccionaron el README, las poses de cameraPath.ts y la composición de efectos en CarScene.ts. La nota de octubre describe la versión anterior.
+- Los README locales de Magnifest, Valdani 21 y Ferreñaf aportan ejemplos de recorrido de producto, galería editorial y servicios multipágina. Las adaptaciones son ejercicios de diseño.
+- Se recuperaron cuatro guías del paquete educativo Astro-360 de septiembre. Las recomendaciones de integración se aplican solo al alcance estático acordado.
+- [YouTube Skill Architect](https://github.com/soyenriquerocha/youtube-skill-architect) sirvió como referencia de entrevista y presentación del repositorio.
+
+El paquete es autónomo. No incluye modelos, imágenes, marcas gráficas ni código de los clientes. No se repitieron las pruebas visuales de esos proyectos.

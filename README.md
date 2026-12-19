@@ -1,37 +1,51 @@
-# Astro-360
+# Astro-360 · Bootcamp de Ecosistema Digital 360
 
-Habilidad reutilizable para crear webs con **Astro, narrativa visual y movimiento con propósito**. Reúne el método de Inmersiva y permite incorporar nuevas técnicas con historial en GitHub.
+**Versión 1.1.0 · Codex y Claude Code**
 
-**Versión:** 1.0.0 · **Nombre visible:** Astro-360 · **Invocación:** `$astro-360`.
+Convierte una conversación con el cliente en una web estática en Astro. El asistente revisa tus materiales, te pregunta lo que falta y construye el proyecto con una acción principal que puedas probar.
 
-## Incluye
+[Prompt para la PPT y ejercicios](docs/PROMPT-BOOTCAMP.md) · [Casos de diseño](skills/astro-360/references/rutas.md) · [WhatsApp](skills/astro-360/references/contacto.md)
 
-- Brief, narrativa, dirección visual, componentes Astro y contenido editable.
-- GSAP/ScrollTrigger, Lenis coordinado y Three.js cuando aporte al proyecto.
-- Arquitectura, inmobiliaria, joyería, portfolio y dibujo SVG por scroll.
-- Móvil, teclado, pausa, movimiento reducido, fallback y comprobaciones.
-- Procedimiento para ampliar la habilidad y registrar cada versión.
+## Inicio rápido con el ZIP
 
-No es un starter ejecutable ni exige todas esas librerías. Conserva el stack y preferencias del proyecto. Evoluciona desde `astro-inmersiva`, que se mantiene intacta para los trabajos anteriores.
+1. Descomprime el paquete y abre una carpeta nueva para la web en tu editor.
+2. Copia la carpeta completa `skills/astro-360` en la ruta correspondiente. Crea las carpetas ocultas si faltan. Si ya tienes una versión instalada, revisa su ubicación para evitar duplicados.
+3. Abre un chat nuevo en el proyecto. Comprueba que puedes seleccionar la habilidad y pega el prompt. En Claude Code sustituye `$astro-360` por `/astro-360`.
 
-## Usarla
+| Herramienta | Ruta final dentro del proyecto |
+| --- | --- |
+| Codex | `.agents/skills/astro-360/SKILL.md` |
+| Claude Code | `.claude/skills/astro-360/SKILL.md` |
 
-```text
-Usa $astro-360 para crear una web de arquitectura con dirección editorial
-clara, proyectos reales y scroll que explique el proceso.
-```
+Conserva las subcarpetas junto a SKILL.md. Para ejecutar la web necesitarás Node.js compatible con la versión de Astro elegida y el gestor de paquetes del proyecto. Ejecuta los comandos del README generado en la carpeta de la web.
 
-```text
-Usa $astro-360 para añadir un SVG dibujado por scroll,
-con alternativa estática accesible y pausa manual.
-```
+## Prompt inicial
 
 ```text
-Actualiza $astro-360 con lo aprendido en este proyecto.
-Añade el patrón, sus límites y pruebas; documenta y sube la mejora a GitHub.
+$astro-360 Actúa como diseñador web y desarrollador full stack senior
+especializado en front-end, UX y conversión. Antes de diseñar, entrevístame
+paso a paso sobre mi negocio, público, oferta y acción principal.
+Pídeme logo, referencias, textos y fotos. Si vendo productos, solicita
+variantes, precios y WhatsApp. Espera mis respuestas.
+
+Con mi contexto, crea una web limpia, rápida y accesible en Astro,
+sin base de datos. Prioriza el móvil y usa movimiento cuando ayude
+a explicar la oferta. Implementa y prueba la acción principal.
+Entrégame el repositorio con instrucciones para editar y publicar.
 ```
 
-## Instalación con una sola fuente
+## Qué puedes construir
+
+| Objetivo | Ejemplo | Acción que debes probar |
+| --- | --- | --- |
+| Explicar servicios | Web informativa con galería y contacto | Solicitar cotización |
+| Vender un infoproducto | Landing con muestra, temario y precio | Ir a la inscripción externa |
+| Mostrar un producto | Recorrido con fotos, SVG o 3D | Consultar por el acabado elegido |
+| Recibir consultas de compra | Catálogo con variantes y carrito local | Revisar el subtotal y abrir WhatsApp |
+
+La habilidad genera el proyecto a partir de tus respuestas. Los formularios de correo necesitan un destino configurado. WhatsApp abre un borrador que el visitante envía. No se registran pedidos, se cobran pagos ni se reserva inventario dentro de la web.
+
+## Repositorio para mantenimiento
 
 Clona y enlaza `skills/astro-360` en el directorio de habilidades de tu entorno. Esta instalación utiliza `~/.codex/skills`, siguiendo el destino del creador local. Adapta el destino si tu configuración utiliza otro.
 
