@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 580" width="1280" height="580" role="img" aria-labelledby="title desc">
+<title id="title">Astro 360 · Ecosistema Digital 360</title>
+<desc id="desc">Del brief a una web que vende. El alumno comparte su marca, construye la página y prueba la consulta por WhatsApp.</desc>
+<defs>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#171716}
+.tag{font-weight:bold;font-size:17px;letter-spacing:2px}
+.main{font-size:108px;font-weight:bold;letter-spacing:-6px}
+.small{font-size:21px;fill:#585550}
+.step{font-size:27px;font-weight:bold}
+.orange{fill:#d94c0b}
+</style>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffb55c"/><stop offset="1" stop-color="#ffecce"/></linearGradient>
+<clipPath id="frame"><rect x="717" y="111" width="465" height="225" rx="9"/></clipPath>
+</defs>
+<rect width="1280" height="580" rx="24" fill="#f6f4ee"/>
+<path d="M64 66l16-33 16 33-16-8Z" fill="#e8590c"/>
+<text x="110" y="60" class="tag">ECOSISTEMA DIGITAL 360</text>
+<text x="62" y="193" class="main">Astro <tspan class="orange">360</tspan></text>
+<text x="68" y="251" font-size="36" font-weight="bold">De la entrevista a tu web.</text>
+<text x="69" y="300" font-size="26">Diseña para que tu cliente sepa</text>
+<text x="69" y="334" font-size="26">qué ofreces y cómo contactarte.</text>
+<rect x="693" y="52" width="513" height="313" rx="20" fill="#fff" stroke="#d9d6ce" stroke-width="2"/>
+<circle cx="724" cy="82" r="6" fill="#e8590c"/><circle cx="745" cy="82" r="6" fill="#e9b453"/><circle cx="766" cy="82" r="6" fill="#42936d"/>
+<text x="1181" y="88" text-anchor="end" class="tag">VISTA PREVIA</text>
+<g clip-path="url(#frame)">
+<rect x="717" y="111" width="465" height="225" fill="url(#sky)"/>
+<circle cx="1070" cy="195" r="54" fill="#fff4d5"/>
+<path d="M717 295L850 215 932 237 1030 182 1080 219 1182 154V336H717" fill="#d67446"/>
+<path d="M717 304L865 253 973 285 1118 205 1182 239V336H717" fill="#99422a"/>
+<path d="M717 326L872 295 935 305 1182 232V336H717" fill="#44271e"/>
+<text x="746" y="154" class="tag">RUTAS ANDINAS</text>
+<text x="744" y="215" font-size="54" font-weight="bold">Valle Sur</text>
+<rect x="746" y="252" rx="22" width="186" height="44" fill="#fff"/>
+<text x="839" y="280" text-anchor="middle" font-size="18" font-weight="bold">Consultar fechas</text>
+</g>
+<path d="M66 409H1214" stroke="#ccc8bf" stroke-width="2"/>
+<g class="step">
+<text x="68" y="470"><tspan class="orange">01</tspan>   Tu marca</text>
+<text x="469" y="470"><tspan class="orange">02</tspan>   Tu página</text>
+<text x="869" y="470"><tspan class="orange">03</tspan>   Tu objetivo</text>
+</g>
+<g class="small">
+<text x="68" y="512">Público, fotos y referencias</text>
+<text x="469" y="512">Astro, diseño y movimiento</text>
+<text x="869" y="512">Contacto, venta o consulta</text>
+</g>
+<path d="M372 464h49l-10-10m10 10-10 10m361-10h49l-10-10m10 10-10 10" fill="none" stroke="#e8590c" stroke-width="3"/>
+</svg>
